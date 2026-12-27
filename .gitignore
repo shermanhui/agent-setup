@@ -1,0 +1,13 @@
+# This repo is public, so git ignores every file unless it is listed here.
+# Adding a line below is a decision to publish that file.
+*
+!*/
+
+!/.gitignore
+!/README.md
+!/LICENSE
+!/AGENTS.md
+!/statusline-command.sh
+!/scripts/install.sh
+!/scripts/check-private.sh
+!/.githooks/pre-commit
