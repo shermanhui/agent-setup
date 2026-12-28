@@ -86,6 +86,12 @@ Why: small changes are easier to review and to undo.
 - Update the repo's docs (README, TODO, CHANGELOG, decision records) in the
   same change. Edit an existing script rather than adding a new copy. Keep old
   references (such as IP addresses) when adding new ones.
+- After a PR is merged, clean up without asking: update the local main branch,
+  then remove that PR's worktree and its branch, locally and on GitHub. First
+  check that every commit is in main, that the worktree has no uncommitted or
+  untracked files, and that no other session is using it. List any ignored files
+  that can't be rebuilt, such as `.env` files and databases, and ask before
+  deleting those. If a check fails, keep it and say why.
 
 ## Secrets
 
