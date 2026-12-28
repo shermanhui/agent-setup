@@ -70,8 +70,19 @@ Why: small changes are easier to review and to undo.
 
 - One branch and one PR per change. Commit in meaningful slices, never one big
   commit. Don't merge or force-push unless I ask.
-- PR descriptions are full, simple sentences under a few headings. Use bullets
-  only for real lists.
+- Write PR descriptions for someone who has not seen the code or the chat. Start
+  with two or three sentences: what this changes, and whether the product
+  behaves differently.
+- Then use full, simple sentences under a few headings: why, what changed, how
+  it was checked, trade-offs, and what to do before merging. Leave out a heading
+  that has nothing to say. Use bullets only for real lists.
+- Under "why", state the rule or problem itself and give one example of what
+  could go wrong.
+- Explain a technical term the first time, or leave it out. Put class names,
+  library versions and other details for the reviewer under a last heading,
+  "Details for review".
+- Give each gap or risk its own bullet, the most important first. If numbers
+  don't add up on their own, explain the difference.
 - Update the repo's docs (README, TODO, CHANGELOG, decision records) in the
   same change. Edit an existing script rather than adding a new copy. Keep old
   references (such as IP addresses) when adding new ones.
